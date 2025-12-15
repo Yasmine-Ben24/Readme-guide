@@ -66,7 +66,7 @@ Le site propose :
 1. Cloner le repository GitHub :
 
 ```bash
-git clone https://github.com/votre-organisation/astrotech.git
+git clone https://github.com/AstroTech_Web/astrotech.git
 ```
 
 2. Accéder au dossier du projet :
